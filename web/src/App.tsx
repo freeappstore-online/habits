@@ -570,7 +570,7 @@ export function App() {
             flex: 1,
             minWidth: 140,
             padding: "10px 14px",
-            fontSize: 14,
+            fontSize: "max(16px, 1rem)",
             border: "1px solid var(--color-line)",
             borderRadius: "var(--radius-btn)",
             background: "var(--color-panel)",
@@ -588,7 +588,7 @@ export function App() {
           style={{
             width: 56,
             padding: "10px 0",
-            fontSize: 14,
+            fontSize: "max(16px, 1rem)",
             border: "1px solid var(--color-line)",
             borderRadius: "var(--radius-btn)",
             background: "var(--color-panel)",
